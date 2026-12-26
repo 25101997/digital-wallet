@@ -133,3 +133,35 @@ Desktop.ini
 *.tmp
 *.temp
 *.bak
+
+# .NET
+**/bin/
+**/obj/
+
+# Node / Angular
+***node_modules/
+**/dist/
+**/.angula**
+**/coverage/
+
+# Variables de ent**no
+.env
+.env.*
+!.env.example
+
+# I**
+.vs/
+.idea/
+.vscode/*
+
+# Archivo**temporales
+*.log
+*.tmp
+*.swp
+*~
+
+***espaldos
+*.bak
+*.backup
+*.dump
+`***
